@@ -1,0 +1,9 @@
+numpy
+pillow
+tqdm
+matplotlib
+scikit-image
+opencv-python
+tensorboard
+datasets[vision]
+ipykernel
